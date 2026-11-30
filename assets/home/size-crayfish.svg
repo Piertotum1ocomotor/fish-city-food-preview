@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 106" fill="none">
+  <g stroke="#052b72" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M34 49c1-21-4-37-14-45m26 45c-1-21 4-37 14-45M30 54l-8 6-4 8m13-6-8 7-3 7m12-7-7 8-2 6m27-29 8 6 4 8m-13-6 8 7 3 7m-12-7 7 8 2 6"/>
+    <path d="M29 50c-3-2-6-7-8-13m30 13c3-2 6-7 8-13" stroke-width="4"/>
+  </g>
+  <g fill="#052b72">
+    <path id="claw" d="M19 43C7 43 2 33 7 23 10 17 15 13 22 10l-4 16 13-6c-1 13-4 23-12 23Z"/>
+    <use href="#claw" transform="translate(80 0) scale(-1 1)"/>
+    <path d="M29 88c-3 5-9 10-11 12 5 4 14 2 19-1l3 5 3-5c5 3 14 5 19 1-2-2-8-7-11-12H29Z"/>
+    <path d="M39 33h2c6 5 11 13 12 23 1 8-1 16-4 22l1 12c-2 6-6 9-10 9s-8-3-10-9l1-12c-3-6-5-14-4-22 1-10 6-18 12-23Z"/>
+    <circle cx="32" cy="41" r="2.8"/>
+    <circle cx="48" cy="41" r="2.8"/>
+  </g>
+  <path d="M31 74c5 3 13 3 18 0m-17 7c4 3 12 3 16 0m-16 7c4 3 12 3 16 0" stroke="#eff5ff" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
