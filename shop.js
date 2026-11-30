@@ -257,16 +257,6 @@
     const bottom = node('div', 'product-bottom');
     if (product.available) bottom.append(priceNode(product, 'product-price'), productOrderControls(product));
     card.append(photo, copy, bottom);
-    const bundle = {
-      p7: {id:'p149',text:'Набором: 1 кг S + ящик и 2 бутылки · +27 BYN к 1 кг'},
-      p158: {id:'p153',text:'Те же 15 S + краб · набор за 148 BYN (+40 BYN)'},
-      p159: {id:'p144',text:'Те же 20 S + 2 бутылки, икра и топпер · +140 BYN'}
-    }[product.id];
-    if (bundle && productFor(bundle.id)?.available) {
-      const link = productLink('product-bundle-note',productFor(bundle.id),bundle.text);
-      link.setAttribute('aria-label', bundle.text + '. Посмотреть состав набора.');
-      card.append(link);
-    }
     return card;
   }
 

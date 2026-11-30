@@ -17,3 +17,17 @@
 .shop-page .product-view-description p{break-inside:auto;orphans:3;widows:3}.shop-page .recommend-copy p{font-size:14px;line-height:1.55}.shop-page .recommend-copy .recommend-format{font-size:13px}.shop-page .recommend-copy .recommend-badge{font-size:12px}.shop-page .recommend-copy small{font-size:13px}
 
 .shop-page .landing-guide-grid h2{font-family:Manrope,sans-serif;font-size:19px;line-height:1.35;letter-spacing:-.025em}
+
+/* Keep recommendation photography readable on phones, without upscaling source photos. */
+@media(max-width:760px){
+ .shop-page .recommend-media{height:190px;padding:12px}
+ .shop-page .recommend-media img{width:auto;height:auto;max-width:100%;max-height:166px}
+}
+@media(max-width:600px){
+ .shop-page .recommend-grid,.shop-page .combo-section .recommend-grid,.shop-page .alternatives .recommend-grid{grid-template-columns:minmax(0,1fr)}
+ .shop-page .recommend-card{grid-template-columns:minmax(0,1fr)}
+ .shop-page .recommend-media{height:220px;min-height:0;padding:12px;aspect-ratio:auto}
+ .shop-page .recommend-media img{width:auto;height:auto;max-width:min(100%,240px);max-height:196px}
+ .shop-page .recommend-copy{padding:16px;gap:8px}
+ .shop-page .recommend-copy h3{font-size:16px}
+}
