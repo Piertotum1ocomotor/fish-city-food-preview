@@ -1,0 +1,6 @@
+/* Aqua Splash x Fish City: screen approximation #85CED1; brand navy #052B72. Color-only scope. */
+body.food-palette.palette-aqua-splash{
+ --palette-ink:#173139;--palette-primary:#052B72;--palette-accent:#052B72;--palette-paper:#FFFAF0;--palette-hero:#85CED1;--palette-occasion:#FFFAF0;--palette-catalog:#FFFFFF;--palette-calculator:#CBE9E5;--palette-card:#FFFAF0;--palette-sizes:#85CED1;--palette-delivery:#FFFAF0;--palette-footer:#DDEFEA;--palette-muted:#314D55;--palette-error:#A52E25;--palette-steam:#45676A4A;--palette-glow:#D9EAE155;--palette-line:#17313940;--palette-line-soft:#17313926;--palette-hover:#052B7214;--palette-backdrop:#17313980;--palette-ring-glow:#17313906;--palette-control:#436873;
+}
+body.food-palette.palette-aqua-splash .stepper,body.food-palette.palette-aqua-splash .stepper button,body.food-palette.palette-aqua-splash .delivery-panel select,body.food-palette.palette-aqua-splash .fc-menu-toggle{border-color:var(--palette-control)}
+body.food-palette.palette-aqua-splash .fc-brand,body.food-palette.palette-aqua-splash .delivery-phone{color:var(--palette-primary)}
