@@ -51,7 +51,8 @@ body.food-palette .orbit-content:focus-visible{box-shadow:inset 3px 0 var(--pale
 body.food-palette .orbit-facts li:before{background-color:var(--palette-accent)}
 body.food-palette .orbit-product{border-color:var(--palette-line)}
 body.food-palette .orbit-product>img{background-color:var(--palette-paper)}
-body.food-palette .catalog{background-color:var(--palette-catalog);color:var(--palette-ink)}
+body.food-palette .palette-catalog-shell{background-color:var(--palette-catalog)}
+body.food-palette .catalog{background-color:transparent;color:var(--palette-ink)}
 body.food-palette .category-links a{border-color:var(--palette-line)}
 body.food-palette .category-links a:hover{background-color:var(--palette-primary);color:#FFF9EB}
 body.food-palette .product-photo{background-color:var(--palette-card)}
@@ -72,11 +73,13 @@ body.food-palette .cooker-v4-process{border-color:var(--palette-line)}
 body.food-palette .cooker-v4-steam i{background-image:radial-gradient(ellipse,var(--palette-steam),transparent 65%)}
 body.food-palette .cooker-v4-glow{background-image:radial-gradient(ellipse,var(--palette-glow) 0,var(--palette-line-soft) 45%,transparent 75%)}
 body.food-palette .cooker-v4-links a{color:var(--palette-ink)}
-body.food-palette .sizes{background-color:var(--palette-sizes);color:var(--palette-ink)}
+body.food-palette .palette-sizes-shell{background-color:var(--palette-sizes)}
+body.food-palette .sizes{background-color:transparent;color:var(--palette-ink)}
 body.food-palette .size-item{border-color:var(--palette-line)}
 body.food-palette .delivery{background-color:var(--palette-delivery);color:var(--palette-ink)}
 body.food-palette .delivery-panel select{color:var(--palette-ink);background-color:var(--palette-delivery);border-color:var(--palette-line);background-image:linear-gradient(45deg,transparent 50%,var(--palette-ink) 50%),linear-gradient(135deg,var(--palette-ink) 50%,transparent 50%)}
-body.food-palette .footer{background-color:var(--palette-footer);color:var(--palette-ink)}
+body.food-palette .palette-footer-shell{background-color:var(--palette-footer)}
+body.food-palette .footer{background-color:transparent;color:var(--palette-ink)}
 body.food-palette .shop-dialog{background-color:var(--palette-paper);color:var(--palette-ink)}
 body.food-palette .shop-dialog::backdrop{background-color:var(--palette-backdrop)}
 body.food-palette .shop-dialog .button{background-color:var(--palette-primary);color:#FFF9EB;border-color:var(--palette-primary)}
